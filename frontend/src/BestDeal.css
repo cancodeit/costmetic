@@ -1,0 +1,29 @@
+.deal-container{
+    background-color: white;
+    width: 250PX;
+    height: 400px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 30px;
+}
+.deal-image{
+    width: 150px;
+    height: 180px;
+}
+.buy-now-btn{
+    width: 100%;
+    padding: 15px;
+    background-color: blue;
+    color: white;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-radius: 20px;
+    border: none;
+} 
+.best-deal-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-around;
+    background-color: #e2caca;
+}

@@ -1,0 +1,18 @@
+.nav-container{
+    background-color: #ebe3e3;
+}
+.contain{
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.text{
+    color:black;
+    text-decoration: none;
+    
+}
+.text:hover{
+    color: white;
+    background-color: blueviolet;
+
+}
